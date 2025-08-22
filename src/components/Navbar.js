@@ -108,7 +108,7 @@ function MyNavbar() {
               <Link to="/tous-les-restaus" className="nav-text">Tous les restaurants</Link>
               
               {/* Icône Panier séparée */}
-              <FaShoppingCart className="cart-icon" />
+          
             </Nav>
             <div className="cart-icon ms-3" onClick={toggleCart}>
               <FaShoppingCart color="white" size={20} />
